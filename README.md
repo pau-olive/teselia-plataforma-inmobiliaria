@@ -128,6 +128,8 @@ npm test             # 40 tests del dominio
 npm run type-check
 ```
 
+Si tu shell tiene `NODE_ENV=production`, npm no instala las dependencias de desarrollo (Vitest): usa `npm install --include=dev`. La compilación no lo necesita.
+
 ## Estructura del repositorio
 
 ```
